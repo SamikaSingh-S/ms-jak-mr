@@ -2,7 +2,7 @@
 # Double-click in Finder. Moves the four MetaBrain downloads from ~/Downloads into
 # data/metabrain/ in this folder, then pulls out the JAK1/JAK2/JAK3/TYK2 rows with
 # extract_metabrain_regions.sh. Output goes to data/metabrain/regions/.
-cd "$(dirname "$0")" || { echo "Can't open this folder"; read -n 1 -s; exit 1; }
+cd "$(dirname "$0")/.." || { echo "Can't open this folder"; read -n 1 -s; exit 1; }
 mkdir -p data/metabrain logs
 rm -f data/metabrain/*.part logs/metabrain_copy.sh logs/metabrain_copy.log   # leftovers from an earlier attempt
 LOG="logs/extract_metabrain_$(date +%Y%m%d_%H%M%S).log"

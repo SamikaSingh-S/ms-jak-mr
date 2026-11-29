@@ -1,7 +1,7 @@
 #!/bin/bash
 # Double-click: downloads FinnGen R13 (DF13) MS summary statistics (public Google Cloud bucket, per the FinnGen
 # registration email of 29 Nov 2026), then re-runs the follow-up analyses (H1 now uses DF13 instead of R5).
-cd "$(dirname "$0")" || exit 1
+cd "$(dirname "$0")/.." || exit 1
 mkdir -p logs data
 LOG="logs/finngen_$(date +%Y%m%d_%H%M%S).log"
 B=https://storage.googleapis.com/finngen-public-data-r13/summary_stats

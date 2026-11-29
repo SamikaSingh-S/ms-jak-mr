@@ -1,6 +1,6 @@
 #!/bin/bash
 # Double-click: extracts any new MetaBrain regions (if the chromosome files are present) and runs panel_coloc.R.
-cd "$(dirname "$0")" || exit 1
+cd "$(dirname "$0")/.." || exit 1
 mkdir -p logs data/metabrain/regions
 KEEP='{print $1"\t"$2"\t"$3"\t"$4"\t"$5"\t"$6"\t"$7"\t"$8"\t"$9"\t"$10"\t"$11"\t"$12"\t"$13"\t"$14"\t"$15"\t"$16"\t"$17}'
 for pair in "12 TNFRSF1A" "10 IL2RA"; do

@@ -1,7 +1,7 @@
 # Pre-registration draft: follow-up analyses for the JAK–MS Mendelian randomization study
 
 **Status:** DRAFT, not yet registered. Register on OSF Registries (template: "Secondary data preregistration") **before** any of the analyses below are run.
-**Prepared:** 28 Nov 2026. **Author:** Samika Singh (mentor: Dr. Asia Hoile).
+**Prepared:** 28 Nov 2026. **Authors:** Samika Singh and Santosh Kumar.
 
 ## 0. What has already been seen (transparency statement)
 - Already analysed and known to the author: JAK1/JAK2/JAK3 (and TYK2) expression → MS in the IMSGC 2019 GWAS (OpenGWAS `ieu-b-18`), using GTEx brain, eQTLGen blood and MetaBrain cortex/cerebellum instruments, including MetaBrain colocalization.
