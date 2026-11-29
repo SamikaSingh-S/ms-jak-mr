@@ -1,0 +1,4 @@
+ukb-b-17670 betas converted from the BOLT-LMM linear scale to log-odds with mu = 1679/462933 (not written in the plan; required for a log-OR analysis).
+H1 re-run with finngen_R13_G6_MS.gz replacing FinnGen R5. Before this run, the H1 'not supported' rule was corrected to the plan's intent (CI lower bound > OR 0.95); the old code tested the upper bound. The earlier SUPPORTED verdict did not depend on this branch.
+MetaBrain panel instruments pruned to r2 < 0.05 before IVW (the plan said 'conditionally independent signals' without a pruning threshold; 0.05 matches the main paper's marginally independent arm).
+Code correction (28 Nov 2026, after the DF13 run): aligned_eaf() returned 1 - EAF for MetaBrain instruments (shown by rs2230588 T: printed 0.25, MetaBrain/FinnGen 0.73-0.75). Fixed in code. No estimate changed: H1 SNPs are not palindromic; the 2 palindromic panel instruments (rs62192064, rs72657509) were dropped as intermediate; Steiger r2 uses 2f(1-f).

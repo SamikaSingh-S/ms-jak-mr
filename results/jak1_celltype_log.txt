@@ -1,0 +1,53 @@
+JAK1 brain cell-type analysis (H4, exploratory) -- 2026-11-28 23:08:43 
+Astrocytes           JAK1 rows  4034 | lead rs1587167 p 0.00337 beta -0.182 
+Endothelial.cells    JAK1 rows  4034 | lead rs17397653 p 0.000429 beta -0.554 
+Excitatory.neurons   JAK1 rows  4034 | lead rs2780816 p 3.53e-11 beta -0.477 
+Inhibitory.neurons   JAK1 rows  4034 | lead rs1889926 p 9.01e-05 beta -0.314 
+Microglia            JAK1 rows  4034 | lead rs12562008 p 0.00231 beta -0.257 
+Oligodendrocytes     JAK1 rows  4034 | lead rs1436756 p 0.00244 beta 0.230 
+OPCs...COPs          JAK1 rows  4034 | lead rs11800909 p 0.000196 beta -0.450 
+Pericytes            JAK1 rows  4034 | lead rs115277317 p 0.000243 beta 0.706 
+snp_pos header: SNP | SNP_id_hg38 | SNP_id_hg19 | effect_allele | other_allele | MAF 
+allele columns used: rsid=SNP effect=effect_allele other=other_allele (beta is per effect allele) 
+querying ieu-b-18 for 505 rsIDs not in the cache 
+
+Per cell type (Wald ratio = per eQTL-effect-allele-scaled unit of JAK1 expression; Bonferroni alpha for 8 cell types = 0.0063): 
+           celltype nsnps   lead_snp lead_eqtl_p lead_eqtl_beta F_stat lead_ms_p wald_beta wald_se   wald_p    OR OR_lo OR_hi min_ms_p_window    PP.H0  PP.H1    PP.H2 PP.H3  PP.H4 top_h4_snp
+         Astrocytes  3326 rs12033119    3.37e-03         -0.182   8.59  8.11e-01  -0.02252  0.0943 8.11e-01 0.978 0.813 1.176        6.88e-06 0.145815 0.0490 0.557848 0.188 0.0597 rs12408934
+   Oligodendrocytes  3326  rs1436756    2.44e-03          0.230   9.18  5.97e-02  -0.16441  0.0873 5.97e-02 0.848 0.715 1.007        6.88e-06 0.150573 0.0468 0.576048 0.179 0.0477   rs474568
+          Pericytes  3326 rs60807413    8.98e-04          0.537  11.03  9.09e-01  -0.00633  0.0553 9.09e-01 0.994 0.892 1.108        6.88e-06 0.143226 0.0523 0.547941 0.200 0.0565 rs12408934
+          Microglia  3326 rs12562008    2.31e-03         -0.257   9.29  8.32e-05  -0.40861  0.1038 8.32e-05 0.665 0.542 0.815        6.88e-06 0.142603 0.0454 0.545560 0.174 0.0929 rs12408934
+ Inhibitory.neurons  3326  rs1889926    9.01e-05         -0.314  15.33  2.11e-01  -0.07732  0.0618 2.11e-01 0.926 0.820 1.045        6.88e-06 0.128810 0.0531 0.492789 0.203 0.1223   rs310207
+ Excitatory.neurons  3326   rs167454    3.53e-11         -0.477  43.86  7.92e-03  -0.10778  0.0406 7.92e-03 0.898 0.829 0.972        6.88e-06 0.000114 0.1100 0.000436 0.420 0.4691  rs2780885
+  Endothelial.cells  3326 rs17397653    4.29e-04         -0.554  12.40  3.63e-01  -0.04898  0.0538 3.63e-01 0.952 0.857 1.058        6.88e-06 0.148266 0.0467 0.567225 0.179 0.0592 rs12408934
+        OPCs...COPs  3326 rs11800909    1.96e-04         -0.450  13.87  1.84e-01  -0.10256  0.0772 1.84e-01 0.903 0.776 1.050        6.88e-06 0.143344 0.0465 0.548393 0.178 0.0838  rs3014975
+ top_h4_snp_pp                 class weak_instrument
+        0.0735 LD-confounded (H3>H4)            TRUE
+        0.0738 LD-confounded (H3>H4)            TRUE
+        0.0903 LD-confounded (H3>H4)           FALSE
+        0.0435 LD-confounded (H3>H4)            TRUE
+        0.0506 LD-confounded (H3>H4)           FALSE
+        0.0847            unresolved           FALSE
+        0.1212 LD-confounded (H3>H4)           FALSE
+        0.1367 LD-confounded (H3>H4)           FALSE
+
+Pre-specified in-gene instruments in each cell type (direction vs MetaBrain cortex): 
+           celltype       snp bryois_beta_per_metabrain_effect_allele bryois_p metabrain_cortex_beta same_direction
+         Astrocytes rs2230588                                 0.10101 1.78e-01                 0.665           TRUE
+         Astrocytes rs1390956                                 0.08128 3.05e-01                 0.183           TRUE
+   Oligodendrocytes rs2230588                                 0.07444 3.65e-01                 0.665           TRUE
+   Oligodendrocytes rs1390956                                 0.00796 9.34e-01                 0.183           TRUE
+          Pericytes rs2230588                                 0.19671 1.19e-01                 0.665           TRUE
+          Pericytes rs1390956                                 0.01915 8.73e-01                 0.183           TRUE
+          Microglia rs2230588                                 0.09218 1.80e-01                 0.665           TRUE
+          Microglia rs1390956                                -0.00875 9.12e-01                 0.183          FALSE
+ Inhibitory.neurons rs2230588                                 0.25306 3.30e-03                 0.665           TRUE
+ Inhibitory.neurons rs1390956                                -0.11293 2.31e-01                 0.183          FALSE
+ Excitatory.neurons rs2230588                                 0.47823 3.96e-11                 0.665           TRUE
+ Excitatory.neurons rs1390956                                -0.03028 7.28e-01                 0.183          FALSE
+  Endothelial.cells rs2230588                                 0.14777 2.15e-01                 0.665           TRUE
+  Endothelial.cells rs1390956                                 0.02479 8.20e-01                 0.183           TRUE
+        OPCs...COPs rs2230588                                 0.00377 9.60e-01                 0.665           TRUE
+        OPCs...COPs rs1390956                                -0.11386 1.74e-01                 0.183          FALSE
+
+Deviations / assumptions: SE derived from p and beta; N = 192 for every cell type; MAF from MetaBrain Cortex-EUR; only SNPs present in Bryois, MetaBrain JAK1 region and IMSGC are used. 

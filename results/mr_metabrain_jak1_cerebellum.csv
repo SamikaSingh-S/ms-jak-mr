@@ -1,0 +1,2 @@
+"id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"metabrain_jak1_cb","ieu-b-18","multiple sclerosis || id:ieu-b-18","JAK1 cerebellum expression (MetaBrain)","Wald ratio",1,-0.13600259606323,0.0473854887177937,0.00410300790904974

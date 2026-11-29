@@ -1,0 +1,5 @@
+"method","n_estimates","beta","se","pval","usable"
+"naive IVW (6 tissue estimates, assumes independence)",6,-0.121318255196311,0.0156974176992782,1.08779676034421e-14,"NO - pseudo-replication: 6 estimates from 4 SNPs"
+"naive IVW (4 unique SNPs, assumes independence)",4,-0.110284367846257,0.0175858581747379,3.58284687294659e-10,"NO - the 4 SNPs are correlated at r = 0.86-0.997"
+"LD-aware GLS (4 unique SNPs, signed LD matrix)",4,0.0015945943502772,0.0037242271427039,0.668528917080639,"NO - near-singular V, negative weights"
+"single most precise instrument",1,-0.0887982717708574,0.0247561474979526,0.000334609454015427,"YES - recommended headline estimate"

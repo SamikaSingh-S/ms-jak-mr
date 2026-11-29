@@ -1,0 +1,136 @@
+feasibility check -- 2026-11-28 22:07:30 
+
+=== MetaBrain (EUR) conditionally independent cis-eQTL signals per gene x region ===
+          
+           Cerebellum-EUR Cortex-EUR
+  JAK1                  2          5
+  TYK2                  1          2
+  TNFRSF1A              1          2
+  IFNAR1                2          2
+  IFNAR2                2          3
+  S1PR1                 0          1
+  ITGA4                 1          4
+  IL2RA                 1          1
+  CD52                  1          2
+  MS4A1                 0          0
+
+=== eQTLGen (OpenGWAS) LD-clumped top hits ===
+JAK1      eqtl-a-ENSG00000162434   top hits  1 | cis  1 | trans  0 | min p 1.4e-12 | drug: (study gene)
+TYK2      eqtl-a-ENSG00000105397   top hits  4 | cis  2 | trans  2 | min p 7.9e-170 | drug: deucravacitinib / P1104A
+TNFRSF1A  eqtl-a-ENSG00000067182   top hits  5 | cis  1 | trans  4 | min p 6.7e-214 | drug: anti-TNF (worsens MS)
+IFNAR1    eqtl-a-ENSG00000142166   top hits  6 | cis  4 | trans  2 | min p 1.9e-303 | drug: interferon-beta
+IFNAR2    eqtl-a-ENSG00000159110   top hits  4 | cis  3 | trans  1 | min p 3.3e-310 | drug: interferon-beta
+S1PR1     eqtl-a-ENSG00000170989   top hits  1 | cis  1 | trans  0 | min p 6.2e-34 | drug: fingolimod, siponimod
+ITGA4     eqtl-a-ENSG00000115232   top hits  4 | cis  4 | trans  0 | min p 3.3e-310 | drug: natalizumab
+IL2RA     eqtl-a-ENSG00000134460   top hits  3 | cis  1 | trans  2 | min p 8.8e-56 | drug: daclizumab
+CD52      eqtl-a-ENSG00000169442   top hits  4 | cis  4 | trans  0 | min p 1.0e-124 | drug: alemtuzumab
+MS4A1     eqtl-a-ENSG00000156738   top hits  4 | cis  1 | trans  3 | min p 8.6e-11 | drug: ocrelizumab, rituximab
+
+=== OpenGWAS datasets with 'multiple sclerosis' in the trait ===
+                 id
+ ebi-a-GCST90093346
+ ebi-a-GCST90093345
+ ebi-a-GCST90093344
+ ebi-a-GCST90093343
+ ebi-a-GCST90093342
+ ebi-a-GCST90093341
+ ebi-a-GCST90093340
+ ebi-a-GCST90093339
+ ebi-a-GCST90093338
+ ebi-a-GCST90093337
+ ebi-a-GCST90093336
+ ebi-a-GCST90093335
+ ebi-a-GCST90093334
+ ebi-a-GCST90093333
+ ebi-a-GCST90093332
+ ebi-a-GCST90093331
+ ebi-a-GCST90093330
+ ebi-a-GCST90093329
+ ebi-a-GCST90093328
+ ebi-a-GCST90093327
+   ebi-a-GCST003566
+        ukb-b-17670
+           ieu-b-18
+          ieu-a-820
+          ieu-a-821
+         ieu-a-1024
+         ieu-a-1025
+       finn-b-G6_MS
+   ebi-a-GCST005531
+   ebi-a-GCST001198
+                                                                                                                                                                                            trait
+                    Neutralising antibody response to interferon beta therapy in multiple sclerosis in patients positive for neutralising antibodies (antibody titre; all treatment preparations)
+                   Neutralising antibody response to interferon beta therapy in multiple sclerosis in patients positive for neutralising antibodies (antibody titre; IFN<U+03B2>-1b subcutaneous)
+ Neutralising antibody response to interferon beta therapy in multiple sclerosis in patients positive for neutralising antibodies (antibody titre; IFN<U+03B2>-1a subcutaneous and intramuscular)
+                  Neutralising antibody response to interferon beta therapy in multiple sclerosis in patients positive for neutralising antibodies (antibody titre; IFN<U+03B2>-1a intramuscular)
+                   Neutralising antibody response to interferon beta therapy in multiple sclerosis in patients positive for neutralising antibodies (antibody titre; IFN<U+03B2>-1a subcutaneous)
+                                                                         Binding antibody response to interferon beta therapy in multiple sclerosis (antibody levels; all treatment preparations)
+                                                                        Binding antibody response to interferon beta therapy in multiple sclerosis (antibody levels; IFN<U+03B2>-1b subcutaneous)
+                                                      Binding antibody response to interferon beta therapy in multiple sclerosis (antibody levels; IFN<U+03B2>-1a subcutaneous and intramuscular)
+                                                                       Binding antibody response to interferon beta therapy in multiple sclerosis (antibody levels; IFN<U+03B2>-1a intramuscular)
+                                                                        Binding antibody response to interferon beta therapy in multiple sclerosis (antibody levels; IFN<U+03B2>-1a subcutaneous)
+                                                                     Neutralising antibody response to interferon beta therapy in multiple sclerosis (antibody titre; all treatment preparations)
+                                                                    Neutralising antibody response to interferon beta therapy in multiple sclerosis (antibody titre; IFN<U+03B2>-1b subcutaneous)
+                                                  Neutralising antibody response to interferon beta therapy in multiple sclerosis (antibody titre; IFN<U+03B2>-1a subcutaneous and intramuscular)
+                                                                   Neutralising antibody response to interferon beta therapy in multiple sclerosis (antibody titre; IFN<U+03B2>-1a intramuscular)
+                                                                    Neutralising antibody response to interferon beta therapy in multiple sclerosis (antibody titre; IFN<U+03B2>-1a subcutaneous)
+                                                             Neutralising antibody response to interferon beta therapy in multiple sclerosis (presence of antibodies; all treatment preparations)
+                                                            Neutralising antibody response to interferon beta therapy in multiple sclerosis (presence of antibodies; IFN<U+03B2>-1b subcutaneous)
+                                          Neutralising antibody response to interferon beta therapy in multiple sclerosis (presence of antibodies; IFN<U+03B2>-1a subcutaneous and intramuscular)
+                                                           Neutralising antibody response to interferon beta therapy in multiple sclerosis (presence of antibodies; IFN<U+03B2>-1a intramuscular)
+                                                            Neutralising antibody response to interferon beta therapy in multiple sclerosis (presence of antibodies; IFN<U+03B2>-1a subcutaneous)
+                                                                                                                                                                               Multiple sclerosis
+                                                                                                                                       Non-cancer illness code, self-reported: multiple sclerosis
+                                                                                                                                                                               multiple sclerosis
+                                                                                                                                                                               Multiple sclerosis
+                                                                                                                                                                               Multiple sclerosis
+                                                                                                                                                                               Multiple sclerosis
+                                                                                                                                                                               Multiple sclerosis
+                                                                                                                                                                  MS-disease / Multiple Sclerosis
+                                                                                                                                                                               Multiple sclerosis
+                                                                                                                                                                               Multiple sclerosis
+         author year ncase ncontrol sample_size population
+   Andlauer TFM 2020    NA       NA         976   European
+   Andlauer TFM 2020    NA       NA         499   European
+   Andlauer TFM 2020    NA       NA         477   European
+   Andlauer TFM 2020    NA       NA          86   European
+   Andlauer TFM 2020    NA       NA         391   European
+   Andlauer TFM 2020    NA       NA        2745   European
+   Andlauer TFM 2020    NA       NA        1007   European
+   Andlauer TFM 2020    NA       NA        1738   European
+   Andlauer TFM 2020    NA       NA         592   European
+   Andlauer TFM 2020    NA       NA        1146   European
+   Andlauer TFM 2020    NA       NA        2744   European
+   Andlauer TFM 2020    NA       NA        1008   European
+   Andlauer TFM 2020    NA       NA        1736   European
+   Andlauer TFM 2020    NA       NA         591   European
+   Andlauer TFM 2020    NA       NA        1145   European
+   Andlauer TFM 2020   978     1766        2744   European
+   Andlauer TFM 2020   500      508        1008   European
+   Andlauer TFM 2020   478     1258        1736   European
+   Andlauer TFM 2020    86      505         591   European
+   Andlauer TFM 2020   392      753        1145   European
+    Andlauer TF 2016  4888    10395       15283   European
+   Ben Elsworth 2018  1679   461254      462933   European
+ Patsopoulos NA 2019 47429    68374      115803   European
+      Hafler DA 2007   931     1862        2793   European
+   Baranzini SE 2009   978      883        1861   European
+       Sawcer S 2011  9722    17376       27098   European
+        Beecham 2013 14498    24091       38589   European
+             NA 2021  1048   217141          NA   European
+     Beecham AH 2013 14498    24091       38582   European
+       Sawcer S 2011  9772    16849       26621   European
+
+=== OpenGWAS protein datasets mentioning JAK1/JAK2/JAK3/TYK2 ===
+               id                                              trait  author
+ prot-c-5260_80_3                                               TYK2 Suhre K
+ prot-c-4998_50_1                                               JAK2 Suhre K
+      prot-a-3127          Non-receptor tyrosine-protein kinase TYK2  Sun BB
+      prot-a-1598                       Tyrosine-protein kinase JAK2  Sun BB
+      prot-a-1599 Janus kinase and microtubule-interacting protein 3  Sun BB
+ year sample_size
+ 2019          NA
+ 2019          NA
+ 2018        3301
+ 2018        3301
+ 2018        3301

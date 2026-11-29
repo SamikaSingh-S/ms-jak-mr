@@ -1,0 +1,7 @@
+"tissue","id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"Brain_Nucleus_accumbens_basal_ganglia","jul2wb","ieu-b-18","Multiple Sclerosis","JAK1 (Brain_Nucleus_accumbens_basal_ganglia)","Wald ratio",1,-0.422671632896305,0.104646603098927,5.36708127503016e-05
+"Brain_Cortex","qnMcGR","ieu-b-18","Multiple Sclerosis","JAK1 (Brain_Cortex)","Wald ratio",1,-0.13244266441161,0.0369238057206392,0.000334609454015427
+"Brain_Caudate_basal_ganglia","f0I2e6","ieu-b-18","Multiple Sclerosis","JAK1 (Brain_Caudate_basal_ganglia)","Wald ratio",1,-0.31421084342687,0.0777934804759837,5.36708127503016e-05
+"Brain_Cerebellar_Hemisphere","7JlceH","ieu-b-18","Multiple Sclerosis","JAK1 (Brain_Cerebellar_Hemisphere)","Wald ratio",1,-0.084468710196724,0.0318399844453123,0.00798004248674164
+"Brain_Frontal_Cortex_BA9","1gL0u9","ieu-b-18","Multiple Sclerosis","JAK1 (Brain_Frontal_Cortex_BA9)","Wald ratio",1,-0.169874255195193,0.0471309231203915,0.000312988483782032
+"Brain_Cerebellum","uDD5Qw","ieu-b-18","Multiple Sclerosis","JAK1 (Brain_Cerebellum)","Wald ratio",1,-0.0887982717708574,0.0247561474979526,0.000334609454015427

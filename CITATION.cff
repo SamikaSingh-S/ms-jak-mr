@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Genetically predicted JAK1 expression and multiple sclerosis risk: Mendelian randomization code and results"
+authors:
+  - family-names: Singh
+    given-names: Samika
+    affiliation: "Timberline High School, Boise, Idaho, USA"
+  - family-names: Kumar
+    given-names: Santosh
+    affiliation: "Department of Computer Engineering, National Institute of Technology Kurukshetra, India"
+repository-code: "https://github.com/SamikaSingh-S/ms-jak-mr"
+date-released: "2026-11-29"
+version: "2.0"
+keywords:
+  - multiple sclerosis
+  - JAK1
+  - TYK2
+  - Mendelian randomization
+  - eQTL
+  - colocalization
