@@ -1,0 +1,4 @@
+accession,pubmed,first_author,year,journal,risk_allele,risk_allele_freq,OR_per_copy,CI,pvalue,initial_sample,replication_sample
+GCST005531,24076602,Beecham AH,,,rs34536443-C,0.96,1.29,,2e-14,"14,498 European ancestry cases, 24,091 European ancestry controls","14,802 European ancestry cases, 26,703 European ancestry controls"
+GCST009597,31604244,International Multiple Sclerosis Genetics Consortium,,,rs34536443-G,NR,1.204,NR,3e-11,"14,802 European and unknown ancestry cases, 26,703 European and unknown ancestry controls","32,627 European and unknown ancestry cases, 41,672 European and unknown ancestry controls"
+GCST91000613,42706309,Zeng L,,,rs34536443-C,NR,,[0.077-0.147],2e-10,"19,865 European ancestry cases, 623,043 European ancestry controls",NA

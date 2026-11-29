@@ -1,0 +1,6 @@
+"exposure","outcome","id.exposure","id.outcome","samplesize","SNP","b","se","p"
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"rs10493377",-0.118623227044846,0.0553133575560516,0.0319874458654869
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"rs12093269",-0.0975545211110401,0.0274092069269181,0.000372003138966445
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"rs1937461",-0.116699982455388,0.0570196819101657,0.0406913409311478
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"rs2230588",-0.219589886044835,0.150690691041007,0.145054934088835
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"All",-0.115035070804076,0.0460792717509457,0.0125439722778681

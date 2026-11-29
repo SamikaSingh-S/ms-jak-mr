@@ -1,0 +1,7 @@
+"exposure","outcome","id.exposure","id.outcome","samplesize","SNP","b","se","p"
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"rs10493377",0.00453595203976129,0.156651671534038,0.976899956489754
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"rs12093269",-0.459169089462269,0.121613763906153,0.000159601050767512
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"rs1937461",-0.0661184855165656,0.14737966195113,0.653700802578586
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"rs2230588",-0.102061063190293,0.0283489832328952,0.000318013329349963
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"All - Inverse variance weighted",-0.115035070804076,0.0460792717509457,0.0125439722778681
+"JAK1 cortex expression (MetaBrain)","multiple sclerosis || id:ieu-b-18","metabrain_jak1_cortex","ieu-b-18",115803,"All - MR Egger",-0.0984853917733267,0.085714505264851,0.369425631121237

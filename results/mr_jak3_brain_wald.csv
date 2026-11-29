@@ -1,0 +1,4 @@
+"tissue","id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"Brain_Cortex","PRfd4j","ieu-b-18","Multiple Sclerosis","JAK3 (Brain_Cortex)","Wald ratio",1,0.0136554235319512,0.0520886225575348,0.793200010970081
+"Brain_Cerebellar_Hemisphere","PPbPCA","ieu-b-18","Multiple Sclerosis","JAK3 (Brain_Cerebellar_Hemisphere)","Wald ratio",1,0.0245771894075524,0.0245309659804494,0.316399481485664
+"Brain_Cerebellum","Rhv7uB","ieu-b-18","Multiple Sclerosis","JAK3 (Brain_Cerebellum)","Wald ratio",1,0.0226323987112562,0.0225898329396114,0.316399481485664

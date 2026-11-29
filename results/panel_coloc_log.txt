@@ -1,0 +1,64 @@
+panel colocalization -- 2026-11-28 22:34:56 
+
+TYK2      blood 19:9977067-10977067: eQTLGen rows 4144 (max p 1) | MS rows 2078
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+5.36e-167  2.57e-05 2.08e-162  1.00e+00  1.15e-04 
+[1] "PP abf for shared variant: 0.0115%"
+TNFRSF1A  blood 12:5942346-6942346: eQTLGen rows 4465 (max p 1) | MS rows 2514
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.82e-211  8.21e-06 2.22e-206  1.00e+00  2.62e-05 
+[1] "PP abf for shared variant: 0.00262%"
+IFNAR1    blood 21:34170914-35170914: eQTLGen rows 3586 (max p 1) | MS rows 2023
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+1.29e-295  5.75e-01 9.43e-296  4.19e-01  6.83e-03 
+[1] "PP abf for shared variant: 0.683%"
+IL2RA     blood 10:5594697-6594697: eQTLGen rows 5696 (max p 1) | MS rows 3266
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 8.77e-69  1.37e-20  6.38e-49  1.00e+00  1.62e-18 
+[1] "PP abf for shared variant: 1.62e-16%"
+S1PR1     blood 1:101253101-102253101: eQTLGen rows 4822 (max p 1) | MS rows 2447
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.36e-37  6.78e-10  1.38e-27  1.00e+00  7.48e-08 
+[1] "PP abf for shared variant: 7.48e-06%"
+TYK2      brain: MetaBrain variants 5156 | matched to MS 3516
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 1.30e-14  2.40e-05  5.04e-10  9.32e-01  6.79e-02 
+[1] "PP abf for shared variant: 6.79%"
+TNFRSF1A  brain: MetaBrain variants 5179 | matched to MS 3921
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 9.83e-07  6.62e-06  1.20e-01  8.07e-01  7.34e-02 
+[1] "PP abf for shared variant: 7.34%"
+IL2RA     brain: MetaBrain variants 7599 | matched to MS 5754
+PP.H0.abf PP.H1.abf PP.H2.abf PP.H3.abf PP.H4.abf 
+ 2.49e-29  1.37e-20  1.82e-09  1.00e+00  7.11e-10 
+[1] "PP abf for shared variant: 7.11e-08%"
+
+     gene                   tissue eqtl_rows_max_p nsnps lead_eqtl_p lead_ms_p
+   IFNAR1          blood (eQTLGen)               1  1821   1.88e-303  4.34e-05
+    IL2RA          blood (eQTLGen)               1  2885    8.82e-56  6.78e-27
+    IL2RA brain cortex (MetaBrain)              NA  5753    3.04e-16  6.78e-27
+    S1PR1          blood (eQTLGen)               1  2219    6.22e-34  1.36e-14
+ TNFRSF1A          blood (eQTLGen)               1  2209   6.71e-214  7.79e-12
+ TNFRSF1A brain cortex (MetaBrain)              NA  3921    6.63e-07  7.79e-12
+     TYK2          blood (eQTLGen)               1  1821   7.91e-170  3.79e-11
+     TYK2 brain cortex (MetaBrain)              NA  3516    6.35e-16  3.79e-11
+ PP.H3    PP.H4    top_snp top_snp_pp         class      b        p expected
+ 0.419 6.83e-03  rs8178576      1.000 LD-confounded  0.243 1.36e-03       -1
+ 1.000 1.62e-18 rs61839660      1.000 LD-confounded -0.384 1.85e-05        1
+ 1.000 7.11e-10 rs11256593      0.948 LD-confounded  0.332 3.20e-06        1
+ 1.000 7.48e-08  rs1922987      0.668 LD-confounded -0.489 1.22e-05        1
+ 1.000 2.62e-05  rs1800692      1.000 LD-confounded -0.166 5.72e-04       -1
+ 0.807 7.34e-02  rs1860545      0.775 LD-confounded -0.446 5.72e-04       -1
+ 1.000 1.15e-04 rs34725611      0.988 LD-confounded -0.182 4.16e-04        1
+ 0.932 6.79e-02 rs12983665      0.147 LD-confounded -0.275 5.99e-03        1
+ concordant
+      FALSE
+      FALSE
+       TRUE
+      FALSE
+       TRUE
+       TRUE
+      FALSE
+      FALSE
+
+concordance, all informative tested here: 3/8 | coloc-supported only: 0/0

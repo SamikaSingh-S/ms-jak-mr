@@ -1,0 +1,118 @@
+instrument validity checks -- 2026-11-28 21:06:45 
+
+=== 1. molecular (eQTL / pQTL) associations, p < 1e-5 ===
+# A tibble: 9 × 6
+  rsid       id                     trait              beta     se         p
+  <chr>      <chr>                  <chr>             <dbl>  <dbl>     <dbl>
+1 rs10493377 eqtl-a-ENSG00000116678 ENSG00000116678  0.443  0.0113 3.27e-310
+2 rs10493377 eqtl-a-ENSG00000213625 ENSG00000213625  0.728  0.0102 3.27e-310
+3 rs10493377 prot-a-1724            Leptin receptor  0.205  0.0248 1.20e- 16
+4 rs10493377 eqtl-a-ENSG00000162437 ENSG00000162437 -0.0751 0.0119 2.93e- 10
+5 rs10493377 prot-c-5400_52_3       sLeptin R        0.194  0.0434 8.54e-  6
+6 rs1937461  eqtl-a-ENSG00000213625 ENSG00000213625  0.112  0.0129 3.34e- 18
+7 rs1937461  eqtl-a-ENSG00000116678 ENSG00000116678  0.108  0.0129 4.68e- 17
+8 rs2230588  eqtl-a-ENSG00000162434 ENSG00000162434 -0.0849 0.0134 2.53e- 10
+9 rs2230588  eqtl-a-ENSG00000162437 ENSG00000162437  0.0729 0.0134 5.71e-  8
+
+=== 2. non-imaging associations by variant ===
+
+-- rs2230588 : total 140 | imaging 117 
+# A tibble: 12 × 5
+   id                     trait                            beta      se        p
+   <chr>                  <chr>                           <dbl>   <dbl>    <dbl>
+ 1 ebi-a-GCST90002298     Eosinophil counts              0.0169 0.00236 8.61e-13
+ 2 ieu-b-33               eosinophil cell count          0.0169 0.00236 8.61e-13
+ 3 ebi-a-GCST90025987     Eosinophil counts              0.0149 0.00238 1.20e-11
+ 4 ebi-a-GCST90025951     Platelet count                -0.0141 0.00220 2.00e-11
+ 5 ebi-a-GCST90002381     Eosinophil counts              0.0169 0.00253 2.50e-11
+ 6 ebi-a-GCST90002382     Eosinophil percentage of whi…  0.0168 0.00254 4.20e-11
+ 7 ebi-a-GCST90028999     Platelet count                -0.0143 0.00221 9.00e-11
+ 8 eqtl-a-ENSG00000162434 ENSG00000162434               -0.0849 0.0134  2.53e-10
+ 9 ebi-a-GCST90028992     White blood cell count (eosi…  0.0133 0.00237 6.90e-10
+10 ebi-a-GCST90002402     Platelet count                -0.0150 0.00251 2.30e- 9
+11 ebi-a-GCST90002357     Platelet count                -0.0129 0.00217 2.91e- 9
+12 ebi-a-GCST90002400     Plateletcrit                  -0.0149 0.00253 3.80e- 9
+
+-- rs1937461 : total 5 | imaging 0 
+# A tibble: 5 × 5
+  id                     trait                             beta      se        p
+  <chr>                  <chr>                            <dbl>   <dbl>    <dbl>
+1 eqtl-a-ENSG00000213625 ENSG00000213625                0.112   1.29e-2 3.34e-18
+2 eqtl-a-ENSG00000116678 ENSG00000116678                0.108   1.29e-2 4.68e-17
+3 ebi-a-GCST90014002     C reactive protein levels (U…  0.0119  2.34e-3 3.35e- 7
+4 ebi-a-GCST90029070     C-reactive protein levels      0.0111  2.2 e-3 7.21e- 7
+5 ukb-d-1538_1           Major dietary changes in the… -0.00353 7.85e-4 7.06e- 6
+
+-- rs10493377 : total 39 | imaging 0 
+# A tibble: 12 × 5
+   id                     trait                           beta      se         p
+   <chr>                  <chr>                          <dbl>   <dbl>     <dbl>
+ 1 eqtl-a-ENSG00000116678 ENSG00000116678               0.443  0.0113  3.27e-310
+ 2 eqtl-a-ENSG00000213625 ENSG00000213625               0.728  0.0102  3.27e-310
+ 3 ebi-a-GCST90025959     C-reactive protein levels    -0.0267 0.00195 6.50e- 45
+ 4 ebi-a-GCST90014002     C reactive protein levels (… -0.0208 0.00216 4.35e- 22
+ 5 ukb-d-30710_irnt       C-reactive protein           -0.0216 0.00240 2.21e- 19
+ 6 ebi-a-GCST90018950     C-reactive protein           -0.0204 0.0023  2.22e- 19
+ 7 ebi-a-GCST90029070     C-reactive protein levels    -0.0177 0.002   3.55e- 18
+ 8 ieu-b-5135             Age at menarche              -0.0228 0.0027  1.05e- 17
+ 9 prot-a-1724            Leptin receptor               0.205  0.0248  1.20e- 16
+10 ieu-b-5136             Age at menarche              -0.024  0.0029  1.57e- 16
+11 ebi-a-GCST90002351     Neutrophil count             -0.0141 0.00192 2.66e- 13
+12 ieu-b-34               neutrophil cell count        -0.0141 0.00192 2.66e- 13
+
+-- rs12093269 : total 48 | imaging 36 
+# A tibble: 12 × 5
+   id                 trait                                beta      se        p
+   <chr>              <chr>                               <dbl>   <dbl>    <dbl>
+ 1 ebi-a-GCST90002298 Eosinophil counts                 0.0277  2.99e-3 2.16e-20
+ 2 ieu-b-33           eosinophil cell count             0.0277  2.99e-3 2.16e-20
+ 3 ebi-a-GCST90002381 Eosinophil counts                 0.0281  3.20e-3 1.70e-18
+ 4 ebi-a-GCST90028992 White blood cell count (eosinoph… 0.0242  2.99e-3 9.80e-18
+ 5 ebi-a-GCST90002382 Eosinophil percentage of white c… 0.0262  3.21e-3 3.20e-16
+ 6 ebi-a-GCST90013985 Eosinophill count (UKB data fiel… 0.0242  3.19e-3 3.49e-14
+ 7 ukb-d-30210_irnt   Eosinophill percentage            0.0206  3.62e-3 1.16e- 8
+ 8 ukb-b-5477         Methods of admission to hospital… 0.00280 5.64e-4 6.90e- 7
+ 9 ebi-a-GCST004624   Sum eosinophil basophil counts    0.0266  5.37e-3 7.36e- 7
+10 ebi-a-GCST004606   Eosinophil counts                 0.0262  5.36e-3 1.00e- 6
+11 ebi-a-GCST90018953 Eosinophil counts                 0.0114  2.3 e-3 1.11e- 6
+12 ukb-a-228          Home area population density - u… 0.00384 7.97e-4 1.45e- 6
+
+=== 3. TYK2 locus LD (EUR) ===
+signed r:
+               rs280497_A_G rs34536443_C_G rs56273315_T_C
+rs280497_A_G         1.0000        -0.2078        -0.0484
+rs34536443_C_G      -0.2078         1.0000        -0.0272
+rs56273315_T_C      -0.0484        -0.0272         1.0000
+
+r2:
+               rs280497_A_G rs34536443_C_G rs56273315_T_C
+rs280497_A_G         1.0000         0.0432         0.0023
+rs34536443_C_G       0.0432         1.0000         0.0007
+rs56273315_T_C       0.0023         0.0007         1.0000
+
+1000G frequencies:
+       rsid chrom      pos ref alt  AF.EUR
+   rs280497    19 10464687   G   A 0.51790
+ rs34536443    19 10463118   C   G 0.02883
+
+=== 4. outcome datasets ===
+                 id                                   trait         author year
+           ieu-b-18                      multiple sclerosis Patsopoulos NA 2019
+ ebi-a-GCST90013534                    Rheumatoid arthritis           Ha E 2020
+     finn-b-K11_IBD              Inflammatory bowel disease             NA 2021
+      finn-b-E4_DM1                         Type 1 diabetes             NA 2021
+          ieu-b-102                        Major depression      Howard DM 2019
+   ukb-d-30210_irnt                  Eosinophill percentage      Neale lab 2018
+   ukb-d-30090_irnt                           Platelet crit      Neale lab 2018
+   ukb-d-30080_irnt                          Platelet count      Neale lab 2018
+          ukb-a-126 Treatment/medication code: lansoprazole          Neale 2017
+ sample_size  ncase ncontrol population
+      115803  47429    68374   European
+       58284  14361    43923   European
+          NA   5673   213119   European
+          NA   5928   183185   European
+          NA 170756   329443   European
+      349861     NA       NA   European
+      350471     NA       NA   European
+      350474     NA       NA   European
+      337159  12071   325088   European

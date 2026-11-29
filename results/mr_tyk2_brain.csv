@@ -1,0 +1,5 @@
+"id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval","tissue"
+"8t6Ct6","ieu-b-18","Multiple Sclerosis","TYK2 (Brain_Cerebellar_Hemisphere)","Wald ratio",1,-0.256238144625336,0.0568164139794484,6.48485109791225e-06,"Brain_Cerebellar_Hemisphere"
+"OZaZOL","ieu-b-18","Multiple Sclerosis","TYK2 (Brain_Cerebellum)","Wald ratio",1,-0.227238346499336,0.05038620610366,6.48485109791219e-06,"Brain_Cerebellum"
+"Yr1EBT","ieu-b-18","Multiple Sclerosis","TYK2 (Brain_Cortex)","Wald ratio",1,-0.342753967605623,0.0636989149888974,7.41371424420245e-08,"Brain_Cortex"
+"1XeDO8","ieu-b-18","Multiple Sclerosis","TYK2 (Brain_Hypothalamus)","Wald ratio",1,-0.173708353168656,0.098443441413803,0.0776394615756387,"Brain_Hypothalamus"

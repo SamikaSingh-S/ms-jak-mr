@@ -1,0 +1,84 @@
+follow-up analyses -- 2026-11-28 23:00:38 
+
+=========== H1: JAK1 replication in data independent of IMSGC 2019 ===========
+       SNP effect_allele.exposure other_allele.exposure eaf.exposure
+ rs2230588                      T                     C       0.2525
+ rs1390956                      G                     A       0.8211
+ beta.exposure se.exposure
+      0.664754    0.028889
+      0.449912    0.078855
+DEVIATION: ukb-b-17670 betas converted from the BOLT-LMM linear scale to log-odds with mu = 1679/462933 (not written in the plan; required for a log-OR analysis). 
+FinnGen file used: finngen_R13_G6_MS.gz | instrument rows found: 2 
+DEVIATION: H1 re-run with finngen_R13_G6_MS.gz replacing FinnGen R5. Before this run, the H1 'not supported' rule was corrected to the plan's intent (CI lower bound > OR 0.95); the old code tested the upper bound. The earlier SUPPORTED verdict did not depend on this branch. 
+
+-- ukb-b-17670 | instruments: rs2230588 | Steiger 1/1 
+     method nsnp           b         se      pval
+ Wald ratio    1 -0.07139726 0.06209592 0.2502304
+
+-- finn-b-G6_MS | instruments: rs1390956, rs2230588 | Steiger NA/2 
+                    method nsnp          b         se      pval
+ Inverse variance weighted    2 -0.1352845 0.06304912 0.0318969
+
+-- finngen_DF13 | instruments: rs1390956, rs2230588 | Steiger NA/2 
+                    method nsnp           b         se        pval
+ Inverse variance weighted    2 -0.09997314 0.03657231 0.006265091
+
+H1 summary (OR per SD higher JAK1 expression):
+                          outcome nsnp       b     se       p    OR    lo    hi
+                      ukb-b-17670    1 -0.0714 0.0621 0.25023 0.931 0.824 1.052
+                     finn-b-G6_MS    2 -0.1353 0.0630 0.03190 0.873 0.772 0.988
+                     finngen_DF13    2 -0.1000 0.0366 0.00627 0.905 0.842 0.972
+ META: ukb-b-17670 + finngen_DF13   NA -0.0926 0.0315 0.00329 0.912 0.857 0.970
+
+heterogeneity vs IMSGC estimate (OR 0.895): Q p = 0.644
+H1 verdict by the pre-written rule: SUPPORTED 
+
+
+=========== H2: known-drug calibration panel (outcome ieu-b-18) ===========
+DEVIATION: MetaBrain panel instruments pruned to r2 < 0.05 before IVW (the plan said 'conditionally independent signals' without a pruning threshold; 0.05 matches the main paper's marginally independent arm). 
+     gene                   tissue nsnp                    method       b
+     TYK2          blood (eQTLGen)    1                Wald ratio -0.1820
+     TYK2 brain cortex (MetaBrain)    2 Inverse variance weighted -0.2751
+ TNFRSF1A          blood (eQTLGen)    1                Wald ratio -0.1656
+ TNFRSF1A brain cortex (MetaBrain)    1                Wald ratio -0.4462
+   IFNAR1          blood (eQTLGen)    2 Inverse variance weighted  0.2431
+   IFNAR1 brain cortex (MetaBrain)    1                Wald ratio  0.0454
+   IFNAR2          blood (eQTLGen)    3 Inverse variance weighted -0.0762
+   IFNAR2 brain cortex (MetaBrain)    2 Inverse variance weighted  0.0801
+    ITGA4          blood (eQTLGen)    3 Inverse variance weighted -0.0308
+    ITGA4 brain cortex (MetaBrain)    2 Inverse variance weighted -0.0942
+    IL2RA          blood (eQTLGen)    1                Wald ratio -0.3844
+    IL2RA brain cortex (MetaBrain)    1                Wald ratio  0.3317
+    S1PR1          blood (eQTLGen)    1                Wald ratio -0.4885
+    S1PR1 brain cortex (MetaBrain)    1                Wald ratio -0.0737
+     CD52          blood (eQTLGen)    2 Inverse variance weighted -0.0129
+     CD52 brain cortex (MetaBrain)    1                Wald ratio -0.0051
+    MS4A1          blood (eQTLGen)    1                Wald ratio -0.2092
+     se        p steiger expected informative concordant
+ 0.0516 4.16e-04     1/1        1        TRUE      FALSE
+ 0.1001 5.99e-03     2/2        1        TRUE      FALSE
+ 0.0481 5.72e-04     1/1       -1        TRUE       TRUE
+ 0.1295 5.72e-04     1/1       -1        TRUE       TRUE
+ 0.0759 1.36e-03     2/2       -1        TRUE      FALSE
+ 0.0522 3.84e-01     1/1       -1       FALSE         NA
+ 0.0589 1.96e-01     3/3       -1       FALSE         NA
+ 0.0603 1.84e-01     2/2       -1       FALSE         NA
+ 0.0490 5.30e-01     3/3        1       FALSE         NA
+ 0.0879 2.84e-01     2/2        1       FALSE         NA
+ 0.0898 1.85e-05     1/1        1        TRUE      FALSE
+ 0.0712 3.20e-06     1/1        1        TRUE       TRUE
+ 0.1117 1.22e-05     1/1        1        TRUE      FALSE
+ 0.0784 3.47e-01     1/1        1       FALSE         NA
+ 0.0570 8.21e-01     2/2       NA       FALSE         NA
+ 0.0316 8.72e-01     1/1       NA       FALSE         NA
+ 0.2391 3.82e-01     1/1       NA       FALSE         NA
+
+H2: primary-panel informative results 8; concordant 3; discordant 5
+H2 verdict by the pre-written rule: expression-MR direction UNRELIABLE for MS drug targets 
+
+
+=========== H3: TYK2 protein (pQTL) MR, exploratory ===========
+prot-a-3127 : instruments 2 | cis (chr19) 0 
+prot-c-5260_80_3 : instruments 1 | cis (chr19) 0 
+
+Done.
