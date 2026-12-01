@@ -1,0 +1,6 @@
+"arm","id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"JAK2 cortex expression (MetaBrain)","jak2_cortex_expression_metabrain_","ieu-b-18","multiple sclerosis || id:ieu-b-18","JAK2 cortex expression (MetaBrain)","Inverse variance weighted",2,-0.0837828887809829,0.0618817202580096,0.175761953130367
+"JAK3 cortex expression (MetaBrain)","jak3_cortex_expression_metabrain_","ieu-b-18","multiple sclerosis || id:ieu-b-18","JAK3 cortex expression (MetaBrain)","Wald ratio",1,0.0284910303563195,0.108679055104601,0.793200010970081
+"JAK3 cerebellum expression (MetaBrain)","jak3_cerebellum_expression_metabrain_","ieu-b-18","multiple sclerosis || id:ieu-b-18","JAK3 cerebellum expression (MetaBrain)","Wald ratio",1,0.019381834804318,0.0193453825146219,0.316399481485664
+"TYK2 cortex expression (MetaBrain)","tyk2_cortex_expression_metabrain_","ieu-b-18","multiple sclerosis || id:ieu-b-18","TYK2 cortex expression (MetaBrain)","Inverse variance weighted",2,-0.275109067382124,0.100103646709272,0.00599157297083824
+"TYK2 cerebellum expression (MetaBrain)","tyk2_cerebellum_expression_metabrain_","ieu-b-18","multiple sclerosis || id:ieu-b-18","TYK2 cerebellum expression (MetaBrain)","Wald ratio",1,-0.145416154335383,0.0354265422938308,4.04799063126435e-05

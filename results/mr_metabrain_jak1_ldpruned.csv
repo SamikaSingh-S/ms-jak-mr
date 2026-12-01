@@ -1,0 +1,3 @@
+"id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"metabrain_jak1_cortex","ieu-b-18","multiple sclerosis || id:ieu-b-18","JAK1 cortex expression (MetaBrain)","Inverse variance weighted",3,-0.0975545211110401,0.0274092069269181,0.000372003138966445
+"metabrain_jak1_cortex","ieu-b-18","multiple sclerosis || id:ieu-b-18","JAK1 cortex expression (MetaBrain)","Weighted median",3,-0.0996001797263244,0.0284765278071931,0.000469422888799175

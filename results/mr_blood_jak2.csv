@@ -1,0 +1,2 @@
+"id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval"
+"eqtl-a-ENSG00000096968","ieu-b-18","Multiple Sclerosis","JAK2 blood expression","Inverse variance weighted",2,0.032328108125137,0.0560192090854985,0.563878867245308

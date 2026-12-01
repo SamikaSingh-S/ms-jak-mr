@@ -1,0 +1,17 @@
+"celltype","snp","bryois_beta_per_metabrain_effect_allele","bryois_p","metabrain_cortex_beta","same_direction"
+"Astrocytes","rs2230588",0.101009,0.178022,0.664754,TRUE
+"Astrocytes","rs1390956",0.0812847,0.305189,0.183164,TRUE
+"Oligodendrocytes","rs2230588",0.074442,0.364889,0.664754,TRUE
+"Oligodendrocytes","rs1390956",0.00795874,0.934213,0.183164,TRUE
+"Pericytes","rs2230588",0.19671,0.119115,0.664754,TRUE
+"Pericytes","rs1390956",0.0191477,0.873008,0.183164,TRUE
+"Microglia","rs2230588",0.0921796,0.179701,0.664754,TRUE
+"Microglia","rs1390956",-0.00875109,0.912348,0.183164,FALSE
+"Inhibitory.neurons","rs2230588",0.253064,0.0032988,0.664754,TRUE
+"Inhibitory.neurons","rs1390956",-0.112933,0.23105,0.183164,FALSE
+"Excitatory.neurons","rs2230588",0.478233,3.95729e-11,0.664754,TRUE
+"Excitatory.neurons","rs1390956",-0.0302815,0.727639,0.183164,FALSE
+"Endothelial.cells","rs2230588",0.14777,0.215108,0.664754,TRUE
+"Endothelial.cells","rs1390956",0.0247897,0.820445,0.183164,TRUE
+"OPCs...COPs","rs2230588",0.00377267,0.960448,0.664754,TRUE
+"OPCs...COPs","rs1390956",-0.113862,0.174057,0.183164,FALSE
