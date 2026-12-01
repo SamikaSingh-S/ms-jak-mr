@@ -1,0 +1,25 @@
+"id.exposure","id.outcome","outcome","exposure","method","nsnp","b","se","pval","tissue","trait","significant_bonferroni"
+"jul2wb","ukb-d-30210_irnt","Eosinophil_pct","JAK1 (Brain_Nucleus_accumbens_basal_ganglia)","Wald ratio",1,-0.0931984505363528,0.0155876042908224,2.24497016980019e-09,"Brain_Nucleus_accumbens_basal_ganglia","Eosinophil_pct",TRUE
+"qnMcGR","ukb-d-30210_irnt","Eosinophil_pct","JAK1 (Brain_Cortex)","Wald ratio",1,-0.0254480749806206,0.00558210597198406,5.14304907201601e-06,"Brain_Cortex","Eosinophil_pct",TRUE
+"f0I2e6","ukb-d-30210_irnt","Eosinophil_pct","JAK1 (Brain_Caudate_basal_ganglia)","Wald ratio",1,-0.0692830118464306,0.0115877052303276,2.24497016980019e-09,"Brain_Caudate_basal_ganglia","Eosinophil_pct",TRUE
+"7JlceH","ukb-d-30210_irnt","Eosinophil_pct","JAK1 (Brain_Cerebellar_Hemisphere)","Wald ratio",1,-0.0208589351300316,0.00472294036326128,1.00305122932093e-05,"Brain_Cerebellar_Hemisphere","Eosinophil_pct",TRUE
+"1gL0u9","ukb-d-30210_irnt","Eosinophil_pct","JAK1 (Brain_Frontal_Cortex_BA9)","Wald ratio",1,-0.0325871324733646,0.00714202486891685,5.04926859955974e-06,"Brain_Frontal_Cortex_BA9","Eosinophil_pct",TRUE
+"uDD5Qw","ukb-d-30210_irnt","Eosinophil_pct","JAK1 (Brain_Cerebellum)","Wald ratio",1,-0.0170620629554188,0.00374261092795195,5.14304907201601e-06,"Brain_Cerebellum","Eosinophil_pct",TRUE
+"jul2wb","ukb-d-30090_irnt","Platelet_crit","JAK1 (Brain_Nucleus_accumbens_basal_ganglia)","Wald ratio",1,0.0775721096543504,0.0148828963051252,1.86649526542731e-07,"Brain_Nucleus_accumbens_basal_ganglia","Platelet_crit",TRUE
+"qnMcGR","ukb-d-30090_irnt","Platelet_crit","JAK1 (Brain_Cortex)","Wald ratio",1,0.0295966346417358,0.00532972367730771,2.80603393247914e-08,"Brain_Cortex","Platelet_crit",TRUE
+"f0I2e6","ukb-d-30090_irnt","Platelet_crit","JAK1 (Brain_Caudate_basal_ganglia)","Wald ratio",1,0.0576665101319322,0.0110638307298358,1.86649526542731e-07,"Brain_Caudate_basal_ganglia","Platelet_crit",TRUE
+"7JlceH","ukb-d-30090_irnt","Platelet_crit","JAK1 (Brain_Cerebellar_Hemisphere)","Wald ratio",1,0.0264047415433743,0.00450931056812508,4.75276603731698e-09,"Brain_Cerebellar_Hemisphere","Platelet_crit",TRUE
+"1gL0u9","ukb-d-30090_irnt","Platelet_crit","JAK1 (Brain_Frontal_Cortex_BA9)","Wald ratio",1,0.0382890305223073,0.0068191240120319,1.9662073404272e-08,"Brain_Frontal_Cortex_BA9","Platelet_crit",TRUE
+"uDD5Qw","ukb-d-30090_irnt","Platelet_crit","JAK1 (Brain_Cerebellum)","Wald ratio",1,0.0198435301652632,0.00357339724071313,2.80603393247914e-08,"Brain_Cerebellum","Platelet_crit",TRUE
+"jul2wb","ukb-d-30080_irnt","Platelet_count","JAK1 (Brain_Nucleus_accumbens_basal_ganglia)","Wald ratio",1,0.0730625744934446,0.015138379022646,1.3908298700072e-06,"Brain_Nucleus_accumbens_basal_ganglia","Platelet_count",TRUE
+"qnMcGR","ukb-d-30080_irnt","Platelet_count","JAK1 (Brain_Cortex)","Wald ratio",1,0.0261942793607542,0.00542121788698097,1.35299280183375e-06,"Brain_Cortex","Platelet_count",TRUE
+"f0I2e6","ukb-d-30080_irnt","Platelet_count","JAK1 (Brain_Caudate_basal_ganglia)","Wald ratio",1,0.0543141563516184,0.011253754618513,1.3908298700072e-06,"Brain_Caudate_basal_ganglia","Platelet_count",TRUE
+"7JlceH","ukb-d-30080_irnt","Platelet_count","JAK1 (Brain_Cerebellar_Hemisphere)","Wald ratio",1,0.024174687052535,0.00458670502610848,1.35978590699957e-07,"Brain_Cerebellar_Hemisphere","Platelet_count",TRUE
+"1gL0u9","ukb-d-30080_irnt","Platelet_count","JAK1 (Brain_Frontal_Cortex_BA9)","Wald ratio",1,0.0341631306930842,0.00693619245031092,8.421226931762e-07,"Brain_Frontal_Cortex_BA9","Platelet_count",TRUE
+"uDD5Qw","ukb-d-30080_irnt","Platelet_count","JAK1 (Brain_Cerebellum)","Wald ratio",1,0.0175623674429348,0.00363474097562,1.35299280183375e-06,"Brain_Cerebellum","Platelet_count",TRUE
+"jul2wb","ukb-a-126","Lansoprazole","JAK1 (Brain_Nucleus_accumbens_basal_ganglia)","Wald ratio",1,0.00891203814064362,0.0029657568533969,0.00265598869325554,"Brain_Nucleus_accumbens_basal_ganglia","Lansoprazole",FALSE
+"qnMcGR","ukb-a-126","Lansoprazole","JAK1 (Brain_Cortex)","Wald ratio",1,0.00425620336222624,0.00106160492667152,6.09206958149842e-05,"Brain_Cortex","Lansoprazole",TRUE
+"f0I2e6","ukb-a-126","Lansoprazole","JAK1 (Brain_Caudate_basal_ganglia)","Wald ratio",1,0.0066251406597496,0.00220472085131268,0.00265598869325553,"Brain_Caudate_basal_ganglia","Lansoprazole",FALSE
+"7JlceH","ukb-a-126","Lansoprazole","JAK1 (Brain_Cerebellar_Hemisphere)","Wald ratio",1,0.00399855987318975,0.000898108556561228,8.49945206688883e-06,"Brain_Cerebellar_Hemisphere","Lansoprazole",TRUE
+"1gL0u9","ukb-a-126","Lansoprazole","JAK1 (Brain_Frontal_Cortex_BA9)","Wald ratio",1,0.00541377766998302,0.00135614359261584,6.55076857152138e-05,"Brain_Frontal_Cortex_BA9","Lansoprazole",TRUE
+"uDD5Qw","ukb-a-126","Lansoprazole","JAK1 (Brain_Cerebellum)","Wald ratio",1,0.00285363862581634,0.000711769754940048,6.09206958149842e-05,"Brain_Cerebellum","Lansoprazole",TRUE
